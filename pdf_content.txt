@@ -1,0 +1,133 @@
+ 
+  
+  
+AI  Automation  Specialist  –  Technical  Assignment  
+ 
+Objective  
+Evaluate  your  ability  to  build  robust,  scalable  automations  for  real-world  publishing  workflows  using  
+modern
+ 
+no-code/low-code
+ 
+tools
+ 
+(Zapier,
+ 
+Make,
+ 
+n8n)
+ 
+and
+ 
+AI
+ 
+frameworks
+ 
+(OpenAI,
+ 
+LangChain,
+ 
+RAG,
+ 
+etc.).
+ 
+ 
+Mandatory  Task:  Customer  Query  Bot  with  Workflow-Aware  
+Automation
+ 
+Context  
+BookLeaf  receives  hundreds  of  daily  queries  from  authors  across  platforms  (Email,  WhatsApp,  
+Instagram
+ 
+DMs,
+ 
+etc.)
+ 
+asking
+ 
+about:
+ 
+●  Publishing  timelines  
+ ●  Royalty  reports  
+ ●  Dashboard  access  
+ ●  Add-on  status  (e.g.,  Bestseller  Package,  PR,  Award)  
+ ●  Book  sales  
+ 
+Our  internal  status  data  is  stored  in  Supabase,  with  fields  like:  
+●  email  
+ ●  book_title  
+ 
+
+ 
+●  final_submission_date  
+ ●  book_live_date  
+ ●  royalty_status  
+ ●  ISBN  
+ ●  add_on_services  
+ 
+ 
+Your  Task  
+Build  a  multi-channel-ready  query  responder  that  can:  
+●  Accept  natural  language  questions  like:  
+ ○  “Is  my  book  live  yet?”  
+ ○  “When  will  I  get  my  royalty?”  
+ ○  “Where’s  my  author  copy?”  
+ ●  Match  the  query  to  the  relevant  data  in  a  Supabase-like  DB  
+ ●  Respond  with  appropriate  status  and  date  (mocked  data)  
+ ●  Integrate  this  knowledge  base  as  well: Knowledge  Base  Document   
+This  will  allow  the  system  to  answer  queries  beyond  the  DB.  
+Key  Requirements  
+●  If  confidence  <  80%,  escalate  to  a  human  agent  (include  fallback  rule).  
+ ●  Log  all  queries  and  responses  into  a  DB  or  file.  
+ ●  Use  OpenAI  (or  any  LLM)  for  query  interpretation  (classification  /  embedding  search  /  
+prompt-based).
+ 
+ ●  Connect  with  a  Supabase  (or  Supabase-like)  DB  with  mocked  data.  
+ ●  Implement  error  handling:  fallback  if  DB  is  down,  no  match  found,  or  multiple  matches.  
+ ●  Format  output  in  a  chat-like  interface  (CLI,  Postman,  or  simple  web  interface).  
+ ●  Include  a  Loom  video  explaining:  
+ ○  Your  tech  stack  
+ ○  Why  you  chose  the  tools  you  did  
+ 
+ 
+○  What  you  would  improve  if  given  more  time  
+ 
+ 
+Intermediate  Task:  Identity  Unification  Logic  
+Context  
+Authors  contact  us  from  different  platforms  using  different  names/emails:  
+●  Email:  sara.johnson@xyz.com  
+ ●  WhatsApp:  +91  9876543210  
+ ●  Dashboard  registered  name:  Sara  J.  
+ ●  Instagram:  @sarapoetry23  
+ 
+Your  Task  
+Design  (or  partially  build)  a  User  Identity  Unification  System  that:  
+●  Links  all  platforms  to  a  single  internal  author  profile  
+ ●  Uses  fuzzy  logic  or  LLMs  to  match  partial  names/emails/social  handles  
+ ●  Highlights  confidence  scores  
+ ●  Provides  a  fallback  or  “verify  manually”  option  for  low-confidence  matches  
+ 
+This  can  be  delivered  as  a  flowchart,  pseudocode,  or  partial  working  demo  —  we  want  to  see  how  
+you
+ 
+think.
+ 
+ 
+Submission  Guidelines  
+●  Submit  your  assignment  to  hr@bookleafpub.in  
+ ●  Keep  the  founders  in  CC:  shivangiverma@bookleafpub.in ,  musavir@bookleafpub.in (mandatory)  
+ ●  Submission  deadline:  within  36  hours  
+ ●  Your  submission  should  include:  
+ ○  Code  (GitHub  link  or  zipped  folder)  
+ ○  Explanation  in  a  Loom  video  (mandatory)  
+ 
+ 
+○  Screenshots  /  demo  links  
+ ○  A  brief  self-rating  (1-10)  on:  
+ ■  Your  comfort  with  Zapier/Make/n8n  
+ ■  Your  experience  with  LangChain/OpenAI  integrations  
+ ■  Your  system  design  &  troubleshooting  abilities  
+ 
+ 
+ 

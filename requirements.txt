@@ -1,0 +1,8 @@
+langchain==0.2.14
+langchain-community==0.2.12
+langchain-ollama==0.1.1
+chromadb==0.5.5
+streamlit==1.37.1
+rapidfuzz==3.9.6
+pandas==2.2.2
+pydantic==2.8.2
